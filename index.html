@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login Page</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(120deg, #667eea, #764ba2);
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .container {
+            width: 380px;
+            background: white;
+            padding: 35px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+        }
+
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+
+        .welcome {
+            text-align: center;
+            color: gray;
+            margin-bottom: 25px;
+        }
+
+        label {
+            font-weight: bold;
+            color: #333;
+        }
+
+        input[type="email"],
+        input[type="password"] {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0 18px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+        }
+
+        .options {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 13px;
+        }
+
+        a {
+            color: #667eea;
+            text-decoration: none;
+        }
+
+        .login-btn {
+            width: 100%;
+            padding: 13px;
+            margin-top: 22px;
+            background: #667eea;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 17px;
+            cursor: pointer;
+        }
+
+        .login-btn:hover {
+            background: #764ba2;
+        }
+
+        .or {
+            text-align: center;
+            margin: 20px 0;
+            color: gray;
+        }
+
+        .social {
+            display: flex;
+            gap: 10px;
+        }
+
+        .social button {
+            flex: 1;
+            padding: 10px;
+            background: white;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        .signup {
+            text-align: center;
+            margin-top: 25px;
+            font-size: 14px;
+        }
+
+        .footer {
+            text-align: center;
+            color: gray;
+            font-size: 12px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Welcome Back!</h1>
+
+        <p class="welcome">
+            Please login to your account
+        </p>
+
+        <form>
+
+            <label>Email Address</label>
+            <input type="email"
+            placeholder="Enter your email" required>
+
+            <label>Password</label>
+            <input type="password"
+            placeholder="Enter your password" required>
+
+            <div class="options">
+
+                <label>
+                    <input type="checkbox">
+                    Remember Me
+                </label>
+
+                <a href="#">Forgot Password?</a>
+
+            </div>
+
+            <button class="login-btn" type="submit">
+                Login
+            </button>
+
+        </form>
+
+        <div class="or">
+            -------- OR --------
+        </div>
+
+        <div class="social">
+            <button type="button">Google</button>
+            <button type="button">Facebook</button>
+        </div>
+
+        <div class="signup">
+            Don't have an account?
+            <a href="#">Create Account</a>
+        </div>
+
+        <div class="footer">
+            © 2026 My Website. All Rights Reserved.
+        </div>
+    </div>
+
+</body>
+</html>
